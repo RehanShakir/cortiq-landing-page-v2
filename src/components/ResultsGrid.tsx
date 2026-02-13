@@ -15,7 +15,7 @@ export default function ResultsGrid() {
       icon: BarChart3,
       title: '🧠 AI-Driven Story Engine',
       description: 'Understands pacing, emotional arcs, and hook-to-reward timing like a real storyteller.',
-      metric: '97%',
+      metric: '87%',
       metricLabel: 'Retention Rate',
       color: 'from-blue-500 to-blue-600',
     },
@@ -23,7 +23,7 @@ export default function ResultsGrid() {
       icon: TrendingUp,
       title: '✍️ Hook Generator',
       description: 'Get irresistible openings proven to make viewers stop scrolling.',
-      metric: '3.2B+',
+      metric: '10M+',
       metricLabel: 'Views Generated',
       color: 'from-green-500 to-green-600',
     },
@@ -39,26 +39,26 @@ export default function ResultsGrid() {
       icon: Clock,
       title: '📊 Performance Predictor',
       description: 'See the estimated retention rate before you even post.',
-      metric: '400M+',
+      metric: '2M+',
       metricLabel: 'Monthly Views',
       color: 'from-orange-500 to-orange-600',
     },
-    {
-      icon: Users,
-      title: '🕒 Instant Script Drafts',
-      description: 'From raw idea to finished voice-over-ready script in under 60 seconds.',
-      metric: '60s',
-      metricLabel: 'Script Draft',
-      color: 'from-pink-500 to-pink-600',
-    },
-    {
-      icon: Zap,
-      title: '💡 Creator Templates',
-      description: 'Built-in styles for storytelling, reaction, educational, emotional, and Reddit-style formats.',
-      metric: '5+',
-      metricLabel: 'Templates',
-      color: 'from-indigo-500 to-indigo-600',
-    },
+    // {
+    //   icon: Users,
+    //   title: '🕒 Instant Script Drafts',
+    //   description: 'From raw idea to finished voice-over-ready script in under 60 seconds.',
+    //   metric: '60s',
+    //   metricLabel: 'Script Draft',
+    //   color: 'from-pink-500 to-pink-600',
+    // },
+    // {
+    //   icon: Zap,
+    //   title: '💡 Creator Templates',
+    //   description: 'Built-in styles for storytelling, reaction, educational, emotional, and Reddit-style formats.',
+    //   metric: '5+',
+    //   metricLabel: 'Templates',
+    //   color: 'from-indigo-500 to-indigo-600',
+    // },
   ]
 
   const containerVariants = {
@@ -107,7 +107,7 @@ export default function ResultsGrid() {
           </motion.div>
 
           {/* Results Grid */}
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-8">
             {results.map((result, index) => {
               const IconComponent = result.icon
               return (
@@ -183,7 +183,7 @@ export default function ResultsGrid() {
                 Ready to see these results for yourself?
               </h3>
               <p className="text-gray-300 mb-6 max-w-2xl mx-auto">
-                Join thousands of teams already using our platform to transform their data into actionable insights.
+                Join the teams already using our platform to transform their data into actionable insights.
               </p>
               <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
                 <motion.a

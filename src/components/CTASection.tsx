@@ -3,7 +3,7 @@
 import { motion } from 'framer-motion'
 import { useInView } from 'framer-motion'
 import { useRef } from 'react'
-import { ArrowRight, Download, Users, FileText } from 'lucide-react'
+import { ArrowRight } from 'lucide-react'
 import { APP_LINKS } from '@/constants'
 
 export default function CTASection() {
@@ -56,7 +56,7 @@ export default function CTASection() {
               You already have ideas. Now let Cortiq make them viral.
             </h2>
             <p className="text-xl text-gray-300 max-w-3xl mx-auto leading-relaxed">
-              Join 10,000+ creators who turned their thoughts into millions of views.
+              Join 10+ creators who turned their thoughts into millions of views.
             </p>
             <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
               <motion.a
@@ -76,72 +76,6 @@ export default function CTASection() {
                 whileTap={{ scale: 0.95 }}
               >
                 👀 Watch Live Demo
-              </motion.a>
-            </div>
-          </motion.div>
-
-          {/* Resources Section */}
-          <motion.div variants={itemVariants} className="grid grid-cols-1 md:grid-cols-3 gap-8">
-            {/* Templates */}
-            <div className="bg-white/10 backdrop-blur-sm rounded-3xl p-8 border border-white/20 hover:bg-white/20 transition-all duration-300">
-              <div className="w-16 h-16 bg-white/20 rounded-2xl flex items-center justify-center mb-6">
-                <FileText className="w-8 h-8 text-white" />
-              </div>
-              <h3 className="text-xl font-bold text-white mb-4">
-                Free Templates
-              </h3>
-              <p className="text-white/80 mb-6 leading-relaxed">
-                Get started quickly with our collection of pre-built templates and dashboards.
-              </p>
-              <motion.a
-                href="#"
-                className="inline-flex items-center text-white font-medium hover:text-white/80 transition-colors duration-300"
-                whileHover={{ x: 5 }}
-              >
-                Browse Templates
-                <ArrowRight className="ml-2 w-4 h-4" />
-              </motion.a>
-            </div>
-
-            {/* Community */}
-            <div className="bg-white/10 backdrop-blur-sm rounded-3xl p-8 border border-white/20 hover:bg-white/20 transition-all duration-300">
-              <div className="w-16 h-16 bg-white/20 rounded-2xl flex items-center justify-center mb-6">
-                <Users className="w-8 h-8 text-white" />
-              </div>
-              <h3 className="text-xl font-bold text-white mb-4">
-                Join Community
-              </h3>
-              <p className="text-white/80 mb-6 leading-relaxed">
-                Connect with other users, share insights, and get help from our community.
-              </p>
-              <motion.a
-                href="#"
-                className="inline-flex items-center text-white font-medium hover:text-white/80 transition-colors duration-300"
-                whileHover={{ x: 5 }}
-              >
-                Join Community
-                <ArrowRight className="ml-2 w-4 h-4" />
-              </motion.a>
-            </div>
-
-            {/* Resources */}
-            <div className="bg-white/10 backdrop-blur-sm rounded-3xl p-8 border border-white/20 hover:bg-white/20 transition-all duration-300">
-              <div className="w-16 h-16 bg-white/20 rounded-2xl flex items-center justify-center mb-6">
-                <Download className="w-8 h-8 text-white" />
-              </div>
-              <h3 className="text-xl font-bold text-white mb-4">
-                Resources
-              </h3>
-              <p className="text-white/80 mb-6 leading-relaxed">
-                Access guides, tutorials, and best practices to maximize your success.
-              </p>
-              <motion.a
-                href="#"
-                className="inline-flex items-center text-white font-medium hover:text-white/80 transition-colors duration-300"
-                whileHover={{ x: 5 }}
-              >
-                View Resources
-                <ArrowRight className="ml-2 w-4 h-4" />
               </motion.a>
             </div>
           </motion.div>

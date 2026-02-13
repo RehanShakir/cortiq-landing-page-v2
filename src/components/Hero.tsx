@@ -170,19 +170,19 @@ export default function Hero({ scrollY = 0 }: HeroProps)
             className="flex flex-col sm:flex-row items-center justify-center gap-8 pt-8"
           >
             <div className="text-sm text-white">
-              <span className="font-semibold text-white">3.2B+</span> total views generated
+                <span className="font-semibold text-white">10M+</span> total views generated
             </div>
             
             <div className="hidden sm:block w-px h-6 bg-white/30" />
             
             <div className="text-sm text-white">
-              <span className="font-semibold text-white">400M+</span> monthly views
+                <span className="font-semibold text-white">2M+</span> monthly views
             </div>
             
             <div className="hidden sm:block w-px h-6 bg-white/30" />
             
             <div className="text-sm text-white">
-              <span className="font-semibold text-white">97%</span> improved retention
+                <span className="font-semibold text-white">89%+</span> improved retention
             </div>
             
             <div className="hidden sm:block w-px h-6 bg-white/30" />

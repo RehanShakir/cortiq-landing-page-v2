@@ -12,14 +12,8 @@ export default function FeatureStats() {
 
   const stats = [
     {
-      icon: TrendingUp,
-      value: '300%',
-      label: 'Average ROI Increase',
-      description: 'Teams see significant returns within the first quarter',
-    },
-    {
       icon: Users,
-      value: '10K+',
+      value: '20+',
       label: 'Active Users',
       description: 'Growing community of data-driven professionals',
     },
@@ -31,7 +25,7 @@ export default function FeatureStats() {
     },
     {
       icon: Award,
-      value: '99.9%',
+      value: '89%',
       label: 'Uptime Guarantee',
       description: 'Enterprise-grade reliability you can count on',
     },
@@ -79,12 +73,12 @@ export default function FeatureStats() {
               Numbers that speak for themselves
             </h2>
             <p className="text-xl text-gray-300 max-w-3xl mx-auto">
-              See how teams are transforming their business with data-driven insights and measurable results.
+              See how teams are transforming with measurable results.
             </p>
           </motion.div>
 
           {/* Stats Grid */}
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-5xl mx-auto">
             {stats.map((stat, index) => {
               const IconComponent = stat.icon
               return (
