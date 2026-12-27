@@ -2,77 +2,40 @@ import type { Metadata } from "next";
 import { Inter } from "next/font/google";
 import "./globals.css";
 
-const inter = Inter({
-  subsets: ["latin"],
-  variable: "--font-inter",
-});
+const inter = Inter({ subsets: ["latin"], variable: "--font-inter" });
+
+const title = "Cortiq AI: paste a link, get a video script";
+const description =
+  "Cortiq AI reads a YouTube video, a file or a web page and drafts a short-form video script from it. A project by Rehan Shakir.";
+
+// Vercel sets this at build time to the project's production address.
+const host = process.env.VERCEL_PROJECT_PRODUCTION_URL ?? "localhost:3000";
 
 export const metadata: Metadata = {
-  title: "Cortiq - Transform Your Business with Intelligent Insights",
-  description: "Unlock the power of data-driven decision making with our comprehensive analytics platform. Get real-time insights, predictive analytics, and actionable recommendations.",
-  keywords: ["analytics", "data insights", "business intelligence", "predictive analytics", "data visualization"],
-  authors: [{ name: "Cortiq Team" }],
-  creator: "Cortiq",
-  publisher: "Cortiq",
-  formatDetection: {
-    email: false,
-    address: false,
-    telephone: false,
-  },
-  metadataBase: new URL("https://cortiq.ai"),
-  alternates: {
-    canonical: "/",
-  },
+  metadataBase: new URL(
+    host.startsWith("localhost") ? `http://${host}` : `https://${host}`,
+  ),
+  title,
+  description,
+  alternates: { canonical: "/" },
   openGraph: {
-    title: "Cortiq - Transform Your Business with Intelligent Insights",
-    description: "Unlock the power of data-driven decision making with our comprehensive analytics platform. Get real-time insights, predictive analytics, and actionable recommendations.",
-    url: "https://cortiq.ai",
-    siteName: "Cortiq",
-    images: [
-      {
-        url: "/og-image.jpg",
-        width: 1200,
-        height: 630,
-        alt: "Cortiq - Analytics Platform",
-      },
-    ],
-    locale: "en_US",
+    title,
+    description,
+    url: "/",
+    siteName: "Cortiq AI",
     type: "website",
+    images: [{ url: "/demo-poster.jpg", width: 1600, height: 900 }],
   },
-  // twitter: {
-  //   card: "summary_large_image",
-  //   title: "Cortiq - Transform Your Business with Intelligent Insights",
-  //   description: "Unlock the power of data-driven decision making with our comprehensive analytics platform.",
-  //   images: ["/og-image.jpg"],
-  //   creator: "@Cortiq",
-  // },
-  robots: {
-    index: true,
-    follow: true,
-    googleBot: {
-      index: true,
-      follow: true,
-      "max-video-preview": -1,
-      "max-image-preview": "large",
-      "max-snippet": -1,
-    },
-  },
-  // verification: {
-  //   google: "your-google-verification-code",
-  // },
-  icons: {
-    icon: "/favicon.png"
-  }
+  twitter: { card: "summary_large_image" },
+  icons: { icon: "/favicon.png" },
 };
 
 export default function RootLayout({
   children,
-}: Readonly<{
-  children: React.ReactNode;
-}>) {
+}: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="en" className={`${inter.variable} dark`}>
-      <body className="font-sans antialiased bg-gray-900 text-white">
+    <html lang="en" className={inter.variable}>
+      <body className="bg-night font-sans text-white antialiased">
         {children}
       </body>
     </html>
