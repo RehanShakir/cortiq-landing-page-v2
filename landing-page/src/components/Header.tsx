@@ -23,10 +23,8 @@ export default function Header({ isScrolled }: HeaderProps) {
 
   return (
     <>
-      <motion.header
-        initial={{ y: -100 }}
-        animate={{ y: 0 }}
-        className={`fixed top-0 left-0 right-0 z-50 transition-colors duration-300 border-b ${
+      <header
+        className={`animate-slide-down fixed top-0 left-0 right-0 z-50 transition-colors duration-300 border-b ${
           isScrolled
             ? 'bg-gray-900 shadow-soft border-gray-800'
             : 'bg-transparent border-transparent'
@@ -54,16 +52,13 @@ export default function Header({ isScrolled }: HeaderProps) {
 
             {/* Desktop Navigation */}
             <nav className="hidden lg:flex items-center space-x-1">
-              {navigationItems.map((item, index) => (
+              {navigationItems.map((item) => (
                 <motion.a
                   key={item.label}
                   href={`#${item.sectionId}`}
                   className="relative group px-4 py-2 rounded-lg transition-colors duration-300"
                   whileHover={{ y: -2 }}
                   whileTap={{ scale: 0.95 }}
-                  initial={{ opacity: 0, y: -10 }}
-                  animate={{ opacity: 1, y: 0 }}
-                  transition={{ delay: index * 0.1 }}
                 >
                   <span className="relative z-10 text-gray-300 group-hover:text-white font-medium transition-colors duration-300">
                     {item.label}
@@ -121,7 +116,7 @@ export default function Header({ isScrolled }: HeaderProps) {
             </button>
           </div>
         </div>
-      </motion.header>
+      </header>
 
       {/* Mobile Menu */}
       <AnimatePresence>
