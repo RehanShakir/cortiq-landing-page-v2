@@ -52,14 +52,22 @@ export default function Home() {
           </h1>
           <p className="mt-6 max-w-2xl text-lg leading-relaxed text-mist">
             Cortiq AI reads a YouTube video, a file or a web page, then drafts a
-            short-form script from it. Here it is at work.
+            short-form script from it. Try it with sample data, or watch it at
+            work.
           </p>
+          <a
+            href="/demo/board/neural-networks"
+            className="mt-8 inline-block rounded-lg bg-sky px-5 py-3 font-semibold text-night hover:bg-white"
+          >
+            Open the demo
+          </a>
+          <p className="mt-3 text-sm text-mist">No sign-up. Works best on a laptop.</p>
           <div className="mt-10">
             <DemoVideo />
           </div>
           <p className="mt-4 text-sm text-mist">
-            Recorded in the real product. The app itself is not open to the
-            public right now.
+            Recorded in the real product. The demo is the same interface with
+            sample data and prepared answers, so it needs no account.
           </p>
         </section>
 
@@ -102,7 +110,7 @@ export default function Home() {
         <div className="rounded-xl bg-panel p-7 sm:p-10">
           <h2 className="text-2xl font-bold tracking-tight">Want something like this built?</h2>
           <p className="mt-3 max-w-xl leading-relaxed text-mist">
-            I co-founded Cortiq AI and build AI and automation products.
+            Cortiq AI is a personal project. I build AI and automation products.
           </p>
           <a
             href="https://www.rehanshakir.com"

@@ -1,0 +1,1 @@
+self.__SSG_MANIFEST=new Set(["\u002Fboard\u002F[id]","\u002Fboards\u002Fcollection\u002F[id]\u002F[name]"]);self.__SSG_MANIFEST_CB&&self.__SSG_MANIFEST_CB()
