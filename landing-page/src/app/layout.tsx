@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Inter } from "next/font/google";
 import "./globals.css";
 
@@ -7,62 +7,47 @@ const inter = Inter({
   variable: "--font-inter",
 });
 
+// Vercel sets this to the project's production address.
+const host = process.env.VERCEL_PROJECT_PRODUCTION_URL;
+
+const title = "Cortiq AI: turn ideas into short-form video scripts";
+const description =
+  "Cortiq AI reads a YouTube video, a web page or a file, then writes a script for YouTube Shorts, TikToks and Reels. A personal project by Rehan Shakir.";
+
 export const metadata: Metadata = {
-  title: "Cortiq - Transform Your Business with Intelligent Insights",
-  description: "Unlock the power of data-driven decision making with our comprehensive analytics platform. Get real-time insights, predictive analytics, and actionable recommendations.",
-  keywords: ["analytics", "data insights", "business intelligence", "predictive analytics", "data visualization"],
-  authors: [{ name: "Cortiq Team" }],
-  creator: "Cortiq",
-  publisher: "Cortiq",
-  formatDetection: {
-    email: false,
-    address: false,
-    telephone: false,
-  },
-  metadataBase: new URL("https://cortiq.ai"),
+  metadataBase: new URL(host ? `https://${host}` : "http://localhost:3000"),
+  title,
+  description,
+  authors: [{ name: "Rehan Shakir", url: "https://www.rehanshakir.com" }],
   alternates: {
     canonical: "/",
   },
   openGraph: {
-    title: "Cortiq - Transform Your Business with Intelligent Insights",
-    description: "Unlock the power of data-driven decision making with our comprehensive analytics platform. Get real-time insights, predictive analytics, and actionable recommendations.",
-    url: "https://cortiq.ai",
-    siteName: "Cortiq",
+    title,
+    description,
+    url: "/",
+    siteName: "Cortiq AI",
     images: [
       {
         url: "/og-image.jpg",
         width: 1200,
         height: 630,
-        alt: "Cortiq - Analytics Platform",
+        alt: "Cortiq AI: turn ideas into viral scripts in seconds",
       },
     ],
     locale: "en_US",
     type: "website",
   },
-  // twitter: {
-  //   card: "summary_large_image",
-  //   title: "Cortiq - Transform Your Business with Intelligent Insights",
-  //   description: "Unlock the power of data-driven decision making with our comprehensive analytics platform.",
-  //   images: ["/og-image.jpg"],
-  //   creator: "@Cortiq",
-  // },
-  robots: {
-    index: true,
-    follow: true,
-    googleBot: {
-      index: true,
-      follow: true,
-      "max-video-preview": -1,
-      "max-image-preview": "large",
-      "max-snippet": -1,
-    },
+  twitter: {
+    card: "summary_large_image",
   },
-  // verification: {
-  //   google: "your-google-verification-code",
-  // },
   icons: {
-    icon: "/favicon.png"
-  }
+    icon: "/favicon.png",
+  },
+};
+
+export const viewport: Viewport = {
+  themeColor: "#111827",
 };
 
 export default function RootLayout({
