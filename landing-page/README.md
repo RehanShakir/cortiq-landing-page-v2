@@ -16,7 +16,7 @@ npm run dev
 
 - `src/app/page.tsx`: the page and its smooth scrolling (Lenis)
 - `src/components/`: one file per section, animated with Framer Motion
-- `src/constants/index.ts`: the links to the live demo and to rehanshakir.com
+- `src/constants/index.ts`: the links to the app and to rehanshakir.com
 - `tailwind.config.ts`: colours, shadows and type sizes
 - `public/launch.mp4`: the launch video, shortened and compressed
 

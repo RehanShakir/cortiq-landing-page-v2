@@ -7,9 +7,9 @@ import { ArrowRight } from 'lucide-react'
 import { APP_LINKS } from '@/constants'
 
 const facts = [
-  ['No Sign-Up', 'Needed'],
+  ['Free', 'To Try'],
   ['No Credit Card', 'Required'],
-  ['Sample Data', 'Already Loaded'],
+  ['One Board', 'For Videos, Pages And Files'],
 ]
 
 const containerVariants = {
@@ -61,18 +61,18 @@ export default function CTASection() {
               You already have ideas. Now let Cortiq make them viral.
             </h2>
             <p className="text-xl text-white/90 max-w-3xl mx-auto leading-relaxed">
-              Open a board, ask for a script and see what comes back.
+              Open a board, connect your sources and ask for a script.
             </p>
             <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
               <motion.a
-                href={APP_LINKS.DEMO}
+                href={APP_LINKS.SIGNUP}
                 target="_blank"
                 rel="noopener"
                 className="group inline-flex items-center px-8 py-4 bg-white text-gray-900 rounded-full font-semibold text-lg hover:bg-blue-50 transition-colors duration-300 shadow-large"
                 whileHover={{ scale: 1.05, y: -2 }}
                 whileTap={{ scale: 0.95 }}
               >
-                ✨ Open the Live Demo
+                ✨ Open Cortiq
                 <ArrowRight className="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform duration-300" />
               </motion.a>
               <motion.a
@@ -88,7 +88,7 @@ export default function CTASection() {
             </div>
           </motion.div>
 
-          {/* Demo facts */}
+          {/* Facts */}
           <motion.div variants={itemVariants} className="text-center space-y-8">
             <div className="grid grid-cols-1 sm:grid-cols-3 gap-8 max-w-3xl mx-auto">
               {facts.map(([fact, detail]) => (
@@ -100,7 +100,7 @@ export default function CTASection() {
             </div>
 
             <p className="text-white/80 text-sm">
-              The demo uses prepared answers. In the full product, Claude writes them.
+              No credit card required. Just pure creativity, amplified by AI.
             </p>
           </motion.div>
         </motion.div>

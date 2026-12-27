@@ -30,9 +30,9 @@ const steps = [
 
 const builtWith = [
   ["Claude and Gemini", "read the source and write the draft"],
-  ["Playwright", "opens web pages in a real browser"],
   ["Next.js", "runs the interface"],
   ["Node.js and MongoDB", "run the backend"],
+  ["Vercel", "hosts both and streams the answers"],
 ];
 
 export default function Home() {
@@ -52,22 +52,29 @@ export default function Home() {
           </h1>
           <p className="mt-6 max-w-2xl text-lg leading-relaxed text-mist">
             Cortiq AI reads a YouTube video, a file or a web page, then drafts a
-            short-form script from it. Try it with sample data, or watch it at
-            work.
+            short-form script from it. Watch it at work, or open the app and
+            look around.
           </p>
-          <a
-            href="/demo/board/neural-networks"
-            className="mt-8 inline-block rounded-lg bg-sky px-5 py-3 font-semibold text-night hover:bg-white"
-          >
-            Open the demo
-          </a>
-          <p className="mt-3 text-sm text-mist">No sign-up. Works best on a laptop.</p>
+          <div className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-3">
+            <a
+              href="https://cortiq-app.vercel.app/signup"
+              className="inline-block rounded-lg bg-sky px-5 py-3 font-semibold text-night hover:bg-white"
+            >
+              Open Cortiq
+            </a>
+            <a
+              href="https://cortiq-landing-eta.vercel.app"
+              className="py-2 text-mist underline underline-offset-4 hover:text-white"
+            >
+              See the product page
+            </a>
+          </div>
+          <p className="mt-3 text-sm text-mist">Free to sign up, no card needed. Works best on a laptop.</p>
           <div className="mt-10">
             <DemoVideo />
           </div>
           <p className="mt-4 text-sm text-mist">
-            Recorded in the real product. The demo is the same interface with
-            sample data and prepared answers, so it needs no account.
+            Recorded in the real product, where Claude writes the answers.
           </p>
         </section>
 

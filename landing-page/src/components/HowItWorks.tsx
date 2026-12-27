@@ -67,15 +67,15 @@ export default function HowItWorks() {
               From a link to a finished script in three steps
             </h2>
             <p className="text-xl text-gray-300 max-w-3xl mx-auto">
-              The live demo is Cortiq&apos;s real interface with sample data and
-              prepared answers, so you can click around without an account.
+              A video, a web page or a file goes in. Claude reads it and writes
+              the script.
             </p>
           </motion.div>
 
-          {/* The board, as a door into the demo */}
+          {/* The chat, as a door into the app */}
           <motion.div variants={itemVariants} className="max-w-5xl mx-auto">
             <motion.a
-              href={APP_LINKS.DEMO}
+              href={APP_LINKS.SIGNUP}
               target="_blank"
               rel="noopener"
               className="group block bg-white rounded-3xl p-1 border border-gray-200 shadow-[0_0_120px_20px_rgba(43,127,255,0.3)]"
@@ -84,15 +84,15 @@ export default function HowItWorks() {
             >
               <span className="relative block aspect-video rounded-[1.25rem] overflow-hidden">
                 <Image
-                  src="/board.jpg"
-                  alt="A Cortiq board: a YouTube video, a web page and a PDF, each joined by a line to a chat that has written a timed script."
+                  src="/chat.jpg"
+                  alt="A chat in Cortiq that has summed up a video. The next request is being typed: write a two-minute script for it."
                   fill
                   sizes="(min-width: 1088px) 1014px, 94vw"
                   className="object-cover"
                 />
                 <span className="absolute inset-0 flex items-end justify-center pb-4 sm:pb-8 bg-gradient-to-t from-black/80 via-black/10 to-transparent">
                   <span className="inline-flex items-center px-5 py-2.5 sm:px-8 sm:py-4 bg-blue-600 group-hover:bg-blue-500 text-white rounded-full font-semibold text-sm sm:text-lg shadow-large transition-colors duration-300">
-                    Open the Live Demo
+                    Open Cortiq
                     <ArrowRight className="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform duration-300" />
                   </span>
                 </span>

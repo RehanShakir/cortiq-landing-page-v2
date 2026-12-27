@@ -76,26 +76,26 @@ export default function Header({ isScrolled }: HeaderProps) {
             {/* CTA Buttons */}
             <div className="hidden lg:flex items-center space-x-3 relative z-10">
               <motion.a
-                href={APP_LINKS.MAKER}
+                href={APP_LINKS.LOGIN}
                 className="relative group px-4 py-2 text-gray-300 hover:text-white font-medium transition-colors duration-300 rounded-lg"
                 whileHover={{ y: -1 }}
                 whileTap={{ scale: 0.98 }}
                 target="_blank"
                 rel="noopener"
               >
-                <span className="relative z-10">By Rehan Shakir</span>
+                <span className="relative z-10">Login</span>
                 <div className="absolute inset-0 bg-white/5 rounded-lg opacity-0 group-hover:opacity-100 transition-opacity duration-300 -z-10" />
               </motion.a>
 
               <motion.a
-                href={APP_LINKS.DEMO}
+                href={APP_LINKS.SIGNUP}
                 className="relative group px-6 py-2.5 bg-gradient-to-r from-primary-500 to-primary-600 text-white rounded-full font-semibold overflow-hidden shadow-lg hover:shadow-xl transition-shadow duration-300"
                 whileHover={{ scale: 1.05, y: -2 }}
                 whileTap={{ scale: 0.95 }}
                 target="_blank"
                 rel="noopener"
               >
-                <span className="relative z-10">Try the demo</span>
+                <span className="relative z-10">Try for free</span>
 
                 {/* Animated Background */}
                 <div className="absolute inset-0 bg-gradient-to-r from-primary-600 to-primary-700 opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
@@ -175,22 +175,22 @@ export default function Header({ isScrolled }: HeaderProps) {
                 {/* CTA Section */}
                 <div className="p-6 border-t border-gray-700/50 space-y-4 bg-gray-800/30">
                   <a
-                    href={APP_LINKS.MAKER}
+                    href={APP_LINKS.LOGIN}
                     className="block w-full text-center py-3 text-gray-300 hover:text-white font-medium transition-colors duration-200 border border-gray-600 rounded-xl hover:border-gray-500"
                     onClick={closeMobileMenu}
                     target="_blank"
                     rel="noopener"
                   >
-                    By Rehan Shakir
+                    Login
                   </a>
                   <a
-                    href={APP_LINKS.DEMO}
+                    href={APP_LINKS.SIGNUP}
                     className="block w-full text-center py-3 bg-gradient-to-r from-purple-600 to-blue-600 text-white rounded-xl font-semibold hover:from-purple-700 hover:to-blue-700 transition-colors duration-200 shadow-lg"
                     onClick={closeMobileMenu}
                     target="_blank"
                     rel="noopener"
                   >
-                    Try the demo
+                    Try for free
                   </a>
                 </div>
               </div>
