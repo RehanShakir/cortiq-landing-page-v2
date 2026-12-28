@@ -24,12 +24,12 @@ export default function Footer() {
 
           <nav className="flex flex-wrap gap-x-8 gap-y-2">
             <a
-              href={APP_LINKS.DEMO}
+              href={APP_LINKS.SIGNUP}
               target="_blank"
               rel="noopener"
               className="py-2 text-gray-300 hover:text-white transition-colors duration-300"
             >
-              Live demo
+              Open Cortiq
             </a>
             <a
               href={APP_LINKS.MAKER}
@@ -38,6 +38,22 @@ export default function Footer() {
               className="py-2 text-gray-300 hover:text-white transition-colors duration-300"
             >
               rehanshakir.com
+            </a>
+            <a
+              href={APP_LINKS.PP}
+              target="_blank"
+              rel="noopener"
+              className="py-2 text-gray-300 hover:text-white transition-colors duration-300"
+            >
+              Privacy Policy
+            </a>
+            <a
+              href={APP_LINKS.TOS}
+              target="_blank"
+              rel="noopener"
+              className="py-2 text-gray-300 hover:text-white transition-colors duration-300"
+            >
+              Terms of Service
             </a>
           </nav>
         </div>

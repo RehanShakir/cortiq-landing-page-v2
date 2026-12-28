@@ -110,14 +110,14 @@ export default function Hero({ scrollY = 0 }: HeroProps) {
             className="animate-slide-up flex flex-col sm:flex-row items-center justify-center gap-4"
           >
             <motion.a
-              href={APP_LINKS.DEMO}
+              href={APP_LINKS.SIGNUP}
               className="group inline-flex items-center px-8 py-4 bg-white/10 border border-white/20 text-white rounded-full font-semibold text-lg hover:bg-white/20 transition-colors duration-300 shadow-soft"
               whileHover={{ scale: 1.05, y: -2 }}
               whileTap={{ scale: 0.95 }}
               target="_blank"
               rel="noopener"
             >
-              👉 Try the Live Demo
+              👉 Open Cortiq
               <ArrowRight className="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform duration-300" />
             </motion.a>
 

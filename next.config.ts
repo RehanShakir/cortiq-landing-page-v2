@@ -1,11 +1,14 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  // The interactive demo is a prebuilt static site in public/demo.
-  async rewrites() {
+  // A demo with sample data used to be here. Its links lead to the product page now.
+  async redirects() {
     return [
-      { source: "/demo", destination: "/demo/index.html" },
-      { source: "/demo/:path*", destination: "/demo/:path*/index.html" },
+      {
+        source: "/demo/:path*",
+        destination: "https://cortiq-landing-eta.vercel.app",
+        permanent: false,
+      },
     ];
   },
 };
