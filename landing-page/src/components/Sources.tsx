@@ -16,13 +16,13 @@ const sources = [
     icon: Globe,
     value: 'Web pages',
     label: 'Articles, posts, product pages',
-    description: 'Paste an address. Cortiq opens the page in a browser and reads the text.',
+    description: 'Paste an address. Cortiq opens the page and reads the text.',
   },
   {
     icon: FileText,
     value: 'Files',
     label: 'PDF, Word and plain text',
-    description: 'Upload your notes or research, up to 10 MB a file, and write from those.',
+    description: 'Upload your notes or research, up to 4 MB a file, and write from those.',
   },
 ]
 
